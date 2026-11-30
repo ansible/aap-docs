@@ -1,0 +1,69 @@
+:_mod-docs-content-type: REFERENCE
+
+
+[[aap-portal_2_2_12]]
+
+= Ansible automation portal patch release November 30, 2026 (portal-2.2.12)
+
+
+[role="_abstract"]
+The following security remediations have been implemented in this release of Ansible automation portal patch released on November 30, 2026
+
+This release includes the following components and versions:
+
+[cols="2a,3a", options="header"]
+|====
+| Release Date |
+
+| November 30, 2026
+a|
+
+|====
+
+== Overview
+
+This release of Ansible automation portal 2.2.12 includes 18 security updates addressing critical vulnerabilities in the portal component. The security updates address denial of service, arbitrary command execution, access control bypass, information disclosure, and unauthorized file manipulation vulnerabilities across multiple portal container images.
+
+== CVE
+
+=== Portal
+
+*automation-portal*
+
+* link:https://access.redhat.com/security/cve/CVE-2026-102276[CVE-2026-102276] – brace-expansion: Denial of Service via stack exhaustion from crafted brace patterns [ansible_portal-2.2]. AAP-97275
+
+* link:https://access.redhat.com/security/cve/CVE-2026-102278[CVE-2026-102278] – brace-expansion: Denial of Service via uncontrolled recursion in nested brace patterns [ansible_portal-2.2]. AAP-97243
+
+* link:https://access.redhat.com/security/cve/CVE-2026-102422[CVE-2026-102422] – shell-quote: Arbitrary command execution via improper line terminator handling [ansible_portal-2.2]. AAP-96741
+
+*bootc-automation-portal-rhel9*
+
+* link:https://access.redhat.com/security/cve/CVE-2026-102278[CVE-2026-102278] – brace-expansion: Denial of Service via uncontrolled recursion in nested brace patterns [ansible_portal-2.2]. AAP-97244
+
+* link:https://access.redhat.com/security/cve/CVE-2026-106492[CVE-2026-106492] – @backstage/backend-defaults: Access control bypass via improper service credential delegation [ansible_portal-2.2]. AAP-96030
+
+* link:https://access.redhat.com/security/cve/CVE-2026-106498[CVE-2026-106498] – @backstage/plugin-catalog-backend: Information disclosure via improper URL validation in entity placeholders [ansible_portal-2.2]. AAP-95989
+
+* link:https://access.redhat.com/security/cve/CVE-2026-106500[CVE-2026-106500] – @backstage/plugin-scaffolder-backend: Unauthorized file manipulation via improper task state validation [ansible_portal-2.2]. AAP-95984
+
+* link:https://access.redhat.com/security/cve/CVE-2026-106500[CVE-2026-106500] – @backstage/plugin-scaffolder-backend: Unauthorized file manipulation via improper task state validation [ansible_portal-2.2]. AAP-95998
+
+* link:https://access.redhat.com/security/cve/CVE-2026-106501[CVE-2026-106501] – Backstage: Sensitive information exposure in Scaffolder [ansible_portal-2.2]. AAP-95994
+
+* link:https://access.redhat.com/security/cve/CVE-2026-106503[CVE-2026-106503] – plugin-scaffolder-backend: Authorization bypass via scaffolder action inputs [ansible_portal-2.2]. AAP-96070
+
+* link:https://access.redhat.com/security/cve/CVE-2026-109383[CVE-2026-109383] – undici: Certificate validation bypass via dropped TLS options in Agent [ansible_portal-2.2]. AAP-97834
+
+* link:https://access.redhat.com/security/cve/CVE-2026-109829[CVE-2026-109829] – undici: Cache poisoning and information disclosure via improper cross-origin redirect caching [ansible_portal-2.2]. AAP-97825
+
+* link:https://access.redhat.com/security/cve/CVE-2026-109869[CVE-2026-109869] – undici: Denial of Service via unhandled stream error on excessive content encodings [ansible_portal-2.2]. AAP-97826
+
+* link:https://access.redhat.com/security/cve/CVE-2026-111758[CVE-2026-111758] – markdown-it: Denial of Service via unclosed link reference definitions [ansible_portal-2.2]. AAP-98803
+
+* link:https://access.redhat.com/security/cve/CVE-2026-111759[CVE-2026-111759] – markdown-it: Denial of Service via mismatched quote parsing [ansible_portal-2.2]. AAP-98251
+
+* link:https://access.redhat.com/security/cve/CVE-2026-113872[CVE-2026-113872] – multer: Denial of Service via aborted request during asynchronous file filtering [ansible_portal-2.2]. AAP-99577
+
+* link:https://access.redhat.com/security/cve/CVE-2026-116576[CVE-2026-116576] – systeminformation: Command injection via improper quotation mark sanitization [ansible_portal-2.2]. AAP-99875
+
+* link:ttps://access.redhat.com/security/cve/CVE-2026-87018[CVE-2026-87018] – undici: Denial of Service via TLS renegotiation with mismatched certificate [ansible_portal-2.2]. AAP-97855
