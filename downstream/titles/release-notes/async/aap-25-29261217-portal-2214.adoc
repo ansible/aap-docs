@@ -1,0 +1,122 @@
+:_mod-docs-content-type: REFERENCE
+
+
+[[aap-portal_2_2_14_updated]]
+
+= Ansible automation portal patch release December 17, 2026 2.2.14
+
+
+[role="_abstract"]
+The following security remediations have been implemented in this release of Ansible automation portal patch released on December 17, 2026
+
+This release includes the following components and versions:
+
+[cols="2a,3a", options="header"]
+|====
+| Release Date |
+
+| December 17, 2026
+a|
+
+|====
+
+== Overview
+
+This release of Ansible automation portal 2.2.14 includes 65 security updates and 5 bug fixes. Review the CVE section for the full list of addressed vulnerabilities and their corresponding Jira references.
+
+== CVE
+
+*Portal*
+
+* Ansible automation portal operator Technology Preview
+** link:https://access.redhat.com/security/cve/CVE-2026-106510[CVE-2026-106510] – plugin-techdocs-node: Arbitrary code execution via crafted mkdocs configuration. AAP-96157
+** link:https://access.redhat.com/security/cve/CVE-2026-106556[CVE-2026-106556] – plugin-techdocs-node: arbitrary command execution via configuration sanitization bypass. AAP-96155
+** link:https://access.redhat.com/security/cve/CVE-2026-106557[CVE-2026-106557] – plugin-techdocs-node: Information disclosure via improper Markdown extension configuration validation. AAP-101047
+** link:https://access.redhat.com/security/cve/CVE-2026-106558[CVE-2026-106558] – plugin-techdocs-node: Arbitrary code execution via improper markdown extension configuration. AAP-98810
+** link:https://access.redhat.com/security/cve/CVE-2026-78659[CVE-2026-78659] – http: Denial of Service via HTTP/2 trailer header memory exhaustion. AAP-102411
+** link:https://access.redhat.com/security/cve/CVE-2026-78660[CVE-2026-78660] – http: HTTP response smuggling via malformed HTTP/2 framing headers. AAP-102228
+** link:https://access.redhat.com/security/cve/CVE-2026-151681[CVE-2026-151681] – automation-portal-rhel9-operator: potential privilege escalation due to OLMv0 RBAC role aggregation. AAP-105760
+
+* Ansible automation portal plug-ins
+** link:https://access.redhat.com/security/cve/CVE-2026-125336[CVE-2026-125336] – node-forge: Certificate validation bypass via unenforced X.509 name constraints. AAP-103560
+** link:https://access.redhat.com/security/cve/CVE-2023-54404[CVE-2023-54404] – zod: Denial of service via unbounded array validation. AAP-95509
+** link:https://access.redhat.com/security/cve/CVE-2026-106455[CVE-2026-106455] – plugin-techdocs-node: Information disclosure via improper MkDocs configuration validation. AAP-95980
+** link:https://access.redhat.com/security/cve/CVE-2026-106498[CVE-2026-106498] – plugin-catalog-backend: Information disclosure via improper URL validation in entity placeholders. AAP-95990
+** link:https://access.redhat.com/security/cve/CVE-2026-106505[CVE-2026-106505] – Backstage plugin-techdocs-node: Arbitrary code execution via MkDocs configuration sanitizer bypass. AAP-95988
+** link:https://access.redhat.com/security/cve/CVE-2026-118779[CVE-2026-118779] – node-forge: Denial of Service via inefficient regular expression in PEM decoding. AAP-100445
+** link:https://access.redhat.com/security/cve/CVE-2026-118782[CVE-2026-118782] – node-forge: Integrity verification bypass via zero iteration count in PKCS#12 handling. AAP-100466
+** link:https://access.redhat.com/security/cve/CVE-2026-119187[CVE-2026-119187] – node-forge: Denial of Service via call stack exhaustion in TLS record processing. AAP-100532
+** link:https://access.redhat.com/security/cve/CVE-2026-119188[CVE-2026-119188] – node-forge: Denial of Service via interleaved record during fragmented TLS handshake. AAP-100538
+** link:https://access.redhat.com/security/cve/CVE-2026-119190[CVE-2026-119190] – node-forge: Server or client impersonation via improper handling of deprecated certificate extensions. AAP-100526
+** link:https://access.redhat.com/security/cve/CVE-2026-119191[CVE-2026-119191] – node-forge: Denial of Service via nested ASN.1 BIT STRING decoding. AAP-101138
+** link:https://access.redhat.com/security/cve/CVE-2026-140000[CVE-2026-140000] – websocket-driver: Denial of Service via improper memory buffer retention. AAP-105580
+** link:https://access.redhat.com/security/cve/CVE-2026-140001[CVE-2026-140001] – websocket-driver: Denial of Service via memory exhaustion from incomplete message fragments. AAP-105585
+** link:https://access.redhat.com/security/cve/CVE-2026-140002[CVE-2026-140002] – websocket-driver: Denial of Service via memory exhaustion on closed connections. AAP-105590
+** link:https://access.redhat.com/security/cve/CVE-2026-140003[CVE-2026-140003] – websocket-driver: Denial of Service via improper WebSocket handshake key parsing. AAP-105594
+** link:https://access.redhat.com/security/cve/CVE-2026-140004[CVE-2026-140004] – websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser. AAP-105598
+** link:https://access.redhat.com/security/cve/CVE-2026-140005[CVE-2026-140005] – websocket-driver: Denial of Service via improper pong payload handling. AAP-105604
+** link:https://access.redhat.com/security/cve/CVE-2026-140230[CVE-2026-140230] – node-tar: Denial of Service via deeply nested symbolic link path. AAP-105307
+
+* Ansible automation portal RHEL appliance
+** link:https://access.redhat.com/security/cve/CVE-2026-111756[CVE-2026-111756] – follow-redirects: Information disclosure via array-formatted headers during cross-origin redirects. AAP-103508
+** link:https://access.redhat.com/security/cve/CVE-2026-82049[CVE-2026-82049] – Python tarfile module: File modification and content disclosure via crafted archives. AAP-103724
+** link:https://access.redhat.com/security/cve/CVE-2026-106455[CVE-2026-106455] – plugin-techdocs-node: Information disclosure via improper MkDocs configuration validation. AAP-95982
+** link:https://access.redhat.com/security/cve/CVE-2026-106510[CVE-2026-106510] – plugin-techdocs-node: Arbitrary code execution via crafted mkdocs configuration. AAP-96159
+** link:https://access.redhat.com/security/cve/CVE-2026-106556[CVE-2026-106556] – plugin-techdocs-node: arbitrary command execution via configuration sanitization bypass. AAP-96156
+** link:https://access.redhat.com/security/cve/CVE-2026-106557[CVE-2026-106557] – plugin-techdocs-node: Information disclosure via improper Markdown extension configuration validation. AAP-101045
+** link:https://access.redhat.com/security/cve/CVE-2026-106558[CVE-2026-106558] – plugin-techdocs-node: Arbitrary code execution via improper markdown extension configuration. AAP-98811
+** link:https://access.redhat.com/security/cve/CVE-2026-111181[CVE-2026-111181] – body-parser: Denial of Service via unhandled decompression stream error. AAP-103501
+** link:https://access.redhat.com/security/cve/CVE-2026-116304[CVE-2026-116304] – postgresql: Arbitrary code execution via use-after-free in parallel worker coordination. AAP-102435
+** link:https://access.redhat.com/security/cve/CVE-2026-116306[CVE-2026-116306] – postgresql: Arbitrary code execution via composite-value field assignment type confusion. AAP-102438
+** link:https://access.redhat.com/security/cve/CVE-2026-116309[CVE-2026-116309] – postgresql: Arbitrary code execution via type confusion in PL/Perl. AAP-102439
+** link:https://access.redhat.com/security/cve/CVE-2026-116314[CVE-2026-116314] – postgresql: Arbitrary code execution via crafted archive in pg_restore. AAP-102445
+** link:https://access.redhat.com/security/cve/CVE-2026-116315[CVE-2026-116315] – postgresql: Arbitrary code execution via heap-based buffer overflow in tsvector_delete(). AAP-102448
+** link:https://access.redhat.com/security/cve/CVE-2026-116316[CVE-2026-116316] – PostgreSQL: Privilege escalation via unqualified type resolution in temporary schema. AAP-102450
+** link:https://access.redhat.com/security/cve/CVE-2026-116317[CVE-2026-116317] – postgresql: Arbitrary code execution via heap-based buffer overflow in ts_rank_cd(). AAP-102452
+** link:https://access.redhat.com/security/cve/CVE-2026-116332[CVE-2026-116332] – postgresql: Arbitrary code execution via use-after-free during portal setup. AAP-102497
+** link:https://access.redhat.com/security/cve/CVE-2026-116335[CVE-2026-116335] – PostgreSQL: Arbitrary code execution via operator link type confusion. AAP-102498
+** link:https://access.redhat.com/security/cve/CVE-2026-116336[CVE-2026-116336] – postgresql: Arbitrary code execution via dropped index in REINDEX CONCURRENTLY. AAP-102500
+** link:https://access.redhat.com/security/cve/CVE-2026-118779[CVE-2026-118779] – node-forge: Denial of Service via inefficient regular expression in PEM decoding. AAP-100446
+** link:https://access.redhat.com/security/cve/CVE-2026-118782[CVE-2026-118782] – node-forge: Integrity verification bypass via zero iteration count in PKCS#12 handling. AAP-100468
+** link:https://access.redhat.com/security/cve/CVE-2026-119187[CVE-2026-119187] – node-forge: Denial of Service via call stack exhaustion in TLS record processing. AAP-100536
+** link:https://access.redhat.com/security/cve/CVE-2026-119188[CVE-2026-119188] – node-forge: Denial of Service via interleaved record during fragmented TLS handshake. AAP-100539
+** link:https://access.redhat.com/security/cve/CVE-2026-119190[CVE-2026-119190] – node-forge: Server or client impersonation via improper handling of deprecated certificate extensions. AAP-100528
+** link:https://access.redhat.com/security/cve/CVE-2026-119191[CVE-2026-119191] – node-forge: Denial of Service via nested ASN.1 BIT STRING decoding. AAP-101140
+** link:https://access.redhat.com/security/cve/CVE-2026-120139[CVE-2026-120139] – postgresql: Arbitrary code execution via integer wraparound in tuple-size calculations. AAP-102502
+** link:https://access.redhat.com/security/cve/CVE-2026-120141[CVE-2026-120141] – postgresql: Arbitrary code execution via type confusion in materialized set-returning functions. AAP-102505
+** link:https://access.redhat.com/security/cve/CVE-2026-120142[CVE-2026-120142] – postgresql: Arbitrary code execution via type confusion in anonymous RECORD types. AAP-102507
+** link:https://access.redhat.com/security/cve/CVE-2026-120143[CVE-2026-120143] – postgresql: Arbitrary code execution via use-after-free in trigger functions. AAP-102509
+** link:https://access.redhat.com/security/cve/CVE-2026-120144[CVE-2026-120144] – PostgreSQL: Arbitrary code execution via incomplete type-cache invalidation. AAP-102511
+** link:https://access.redhat.com/security/cve/CVE-2026-120145[CVE-2026-120145] – postgresql: Arbitrary code execution via system catalog replication target. AAP-102513
+** link:https://access.redhat.com/security/cve/CVE-2026-120147[CVE-2026-120147] – postgresql: Arbitrary code execution via use-after-free in dblink extension. AAP-102514
+** link:https://access.redhat.com/security/cve/CVE-2026-120148[CVE-2026-120148] – postgresql: Arbitrary code execution via type confusion in extended statistics. AAP-102517
+** link:https://access.redhat.com/security/cve/CVE-2026-120149[CVE-2026-120149] – postgresql: Arbitrary code execution via foreign batch inserts. AAP-102522
+** link:https://access.redhat.com/security/cve/CVE-2026-120151[CVE-2026-120151] – postgresql: Arbitrary code execution via PL/pgSQL type confusion. AAP-102532
+** link:https://access.redhat.com/security/cve/CVE-2026-120153[CVE-2026-120153] – postgresql: arbitrary code execution via SQL injection in extension-script substitutions. AAP-102534
+** link:https://access.redhat.com/security/cve/CVE-2026-140230[CVE-2026-140230] – node-tar: Denial of Service via deeply nested symbolic link path. AAP-105308
+** link:https://access.redhat.com/security/cve/CVE-2026-14661[CVE-2026-14661] – postgresql: Persistent Denial of Service via arbitrary file append in sslkeylogfile parameter. AAP-102536
+** link:https://access.redhat.com/security/cve/CVE-2026-18447[CVE-2026-18447] – postgresql: Arbitrary code execution via type confusion in SQL-language functions. AAP-102538
+** link:https://access.redhat.com/security/cve/CVE-2026-6460[CVE-2026-6460] – postgresql: Arbitrary code execution via type confusion in data definition commands. AAP-102539
+** link:https://access.redhat.com/security/cve/CVE-2026-6467[CVE-2026-6467] – postgresql: Privilege escalation via uncontrolled search path in extension management. AAP-102542
+
+== Bug fixes
+
+*Portal*
+
+* Fixed an issue where job-template catalog synchronization failures for environments with large organization filters by requesting the correct slash-terminated AAP API endpoint. (AAP-102580)
+* Fixed an issue where the Automation Portal Operator now supports the auth plugin override to disable the built-in AAP authentication provider when a custom replacement is configured. This prevents duplicate-provider registration errors that could stop the Portal backend from starting. GitHub and GitLab authentication providers remain unaffected. (AAP-96034)
+* Fixed an issue where the Automation Portal Operator now supports an explicit plugin image tag or digest through spec.plugins.tag and correctly normalizes OCI image references. This prevents invalid references containing both a tag and a digest, which could cause dynamic plugin installation and Portal startup to fail. (AAP-96913)
+* Fixed an issue where users could see an incorrect "Login failed" notification after successfully signing in to the automation portal through RHAAP. With this update, the sign-in flow correctly recognizes an existing authenticated session and no longer displays the erroneous notification. (AAP-97779)
+* Fixed an issue where RHAAP sign-in failures could expose internal authentication details, such as cookie nonce errors, to users. With this update, the automation portal displays a clear, actionable retry message without exposing sensitive technical details. (AAP-97780)
+
+== Changed features
+
+=== Ansible automation portal operator Technology Preview
+
+The Ansible automation portal operator no longer automatically installs the Red Hat Developer Hub (RHDH) Operator. Before creating an automation portal instance, an administrator must install RHDH Operator 1.10.x using the *All namespaces on the cluster* installation mode and verify that it is ready. This requirement applies to connected and disconnected installations.
+
+Before upgrading the automation portal operator, verify that RHDH Operator 1.10.x is installed and ready, and retain the existing RHDH Operator installation. If your portal uses a custom hostname, review it before upgrading. An administrator must approve a custom hostname for the specific portal instance before the hostname can be applied. Generated hostnames do not require this additional approval.
+
+For installation and upgrade procedures, see link:https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7/install-install_automation_portal_on_openshift_container_platform[Install automation portal on OpenShift using the operator] and link:https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7/upgrade-upgrade_the_automation_portal_operator[Upgrade the automation portal operator]. (AAP-106438)
+
+The automation portal operator remains a Technology Preview feature.
